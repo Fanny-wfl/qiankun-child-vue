@@ -22,6 +22,11 @@ const router = createRouter({
       // which is lazy-loaded when the route is visited.
       component: () => import('../views/AboutView.vue'),
     },
+    {
+      path: '/user',
+      name: 'user-management',
+      component: () => import('../views/UserManagementView.vue'),
+    },
   ],
 })
 
