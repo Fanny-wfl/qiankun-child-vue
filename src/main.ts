@@ -1,3 +1,4 @@
+import 'ant-design-vue/es/style/reset.css'
 import './assets/main.css'
 
 import { createApp } from 'vue'
